@@ -1,0 +1,9 @@
+{
+  "name": "sqlmap-belajar-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lab latihan SQL Injection untuk belajar sqlmap. Khusus edukasi.",
+  "dependencies": {
+    "alasql": "^4.6.1"
+  }
+}
